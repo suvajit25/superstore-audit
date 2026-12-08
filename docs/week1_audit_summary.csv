@@ -1,0 +1,12 @@
+check,result
+Rows,9994
+Columns,21
+Total nulls,0
+Exact duplicate rows,0
+Row ID unique,True
+Order ID+Product ID duplicate rows,8
+4-digit postal codes,449
+Product IDs with >1 name,32
+Negative-profit lines,1871
+Sales total,2297200.86
+Profit total,286397.02
