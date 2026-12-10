@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 desktop.ini
+raw/Online Retail.xlsx
+raw/online_retail_II.xlsx
