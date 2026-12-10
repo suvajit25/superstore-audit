@@ -18,3 +18,7 @@ requirements.txt lists the packages installed in the local virtual environment; 
 
 ## Control totals (for Week 2 reconciliation)
 Sales 2,297,200.86 | Profit 286,397.02
+
+## Data sources
+- Sample Superstore CSV (raw/, included in this repo).
+- Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33 (CC BY 4.0). File used: Online Retail.xlsx. It is not stored in this repo because of its size; download it from UCI and place it in raw/.
