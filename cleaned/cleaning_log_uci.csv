@@ -1,0 +1,4 @@
+step,rows,line_total_sum,note
+raw load,541909,9747747.93,Online Retail.xlsx
+"W2.02-W2.10 rename, text, ids, line_total, flags",541909,9747747.93,flags added before dedup
+W2.06 exact deduplication,536641,9726006.95,"removed 5268 rows, revenue 21740.98"
