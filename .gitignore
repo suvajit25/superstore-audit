@@ -5,3 +5,7 @@ __pycache__/
 desktop.ini
 raw/Online Retail.xlsx
 raw/online_retail_II.xlsx
+
+raw/olist_*.csv
+raw/product_category_name_translation.csv
+*.parquet
