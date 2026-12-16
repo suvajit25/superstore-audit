@@ -1,0 +1,8 @@
+step,rows,sales,profit,note
+raw load,9994,2297200.86,286397.02,latin1
+W2.02 snake_case columns,9994,2297200.86,286397.02,
+W2.03 trim and collapse spaces,9994,2297200.86,286397.02,product_name only
+W2.04/W2.11 dates and ship_delay_days,9994,2297200.86,286397.02,
+W2.05 postal_code as 5-char text,9994,2297200.86,286397.02,
+W2.06 dedup and flag,9994,2297200.86,286397.02,"flagged only, not dropped (mentor decision pending)"
+W2.12 margin flags,9994,2297200.86,286397.02,
