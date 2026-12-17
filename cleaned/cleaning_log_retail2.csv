@@ -1,0 +1,4 @@
+step,rows,line_total_sum,note
+raw load (both sheets),1067371,19287250.55,online_retail_II.xlsx
+"rename, text, ids, line_total, flags",1067371,19287250.55,flags added before dedup
+exact deduplication across both sheets,1033036,18855533.68,"removed 34335 rows, revenue 431716.87"
