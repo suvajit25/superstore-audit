@@ -1,1 +1,19 @@
-
+step,table,rows,note
+W2.05 ZIP prefix as 5-char text,customers,99441,leading zero restored on 23995 rows
+W2.05 ZIP prefix as 5-char text,sellers,3095,leading zero restored on 1027 rows
+W2.05 ZIP prefix as 5-char text,geolocation,1000163,leading zero restored on 245733 rows
+W2.04 timestamps parsed,orders,99441,"columns: order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date"
+W2.04 timestamps parsed,order_items,112650,columns: shipping_limit_date
+W2.04 timestamps parsed,order_reviews,99224,"columns: review_creation_date, review_answer_timestamp"
+W2.13/W2.14 sequence flags and delivery metrics,orders,99441,"flags {'flag_approved_before_purchase': 0, 'flag_carrier_before_approval': 1359, 'flag_customer_before_carrier': 23, 'flag_delivered_no_date': 8, 'flag_date_without_delivery': 6}; orders with any issue 1396"
+W2.15 geolocation to one row per ZIP prefix,geolocation_zip,19010,"from 1000163 rows; 42 coordinates outside Brazil excluded; 19015 prefixes before, 19010 after"
+W2.16 English category names,products,32951,other_unmapped 13; unknown 610
+one review per order (latest answer),order_reviews_latest,98673,from 99224 reviews on 98673 orders
+row count conserved,customers,99441,
+row count conserved,order_items,112650,
+row count conserved,order_payments,103886,
+row count conserved,order_reviews,99224,
+row count conserved,orders,99441,
+row count conserved,products,32951,
+row count conserved,sellers,3095,
+control totals conserved,order_items/order_payments,112650,price 13591643.7; freight 2251909.54; payments 16008872.12
